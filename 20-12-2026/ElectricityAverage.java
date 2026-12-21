@@ -1,5 +1,5 @@
 
-public class Question1 {
+public class ElectricityAverage {
     public static void main(String[] args) {
 
         int[] units = {180, 220, 195, 310, 275, 200};

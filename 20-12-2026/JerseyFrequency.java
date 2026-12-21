@@ -1,5 +1,5 @@
 
-public class Question4 {
+public class JerseyFrequency {
     public static void main(String[] args) {
 
         int[] tags = {3, 1, 3, 2, 1, 3, 4};

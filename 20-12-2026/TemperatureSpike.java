@@ -1,5 +1,5 @@
 
-public class Question2 {
+public class TemperatureSpike {
     public static void main(String[] args) {
 
         int[] readings = {4, -15, 6, 9, 7, 11};

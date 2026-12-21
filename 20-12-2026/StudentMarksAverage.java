@@ -1,5 +1,5 @@
 
-public class Question3 {
+public class StudentMarksAverage {
     public static void main(String[] args) {
 
         int[][] marks = {

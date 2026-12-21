@@ -1,5 +1,5 @@
 
-public class Question5 {
+public class MissingNumber {
     public static void main(String[] args) {
 
         int[] seals = {1, 2, 4, 5, 6};
